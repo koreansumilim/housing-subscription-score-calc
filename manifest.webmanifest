@@ -1,0 +1,17 @@
+{
+  "name": "청약나침반 — 2027 주택청약 가점 계산기 (84점 만점)",
+  "short_name": "청약나침반",
+  "description": "무주택기간 32점·부양가족 35점·청약통장 17점(배우자 최대 3점 합산) 84점 만점 주택청약 가점 계산기.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F1E8",
+  "theme_color": "#F4F1E8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
